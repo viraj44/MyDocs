@@ -1,0 +1,44 @@
+Basic 745,488 62,124
+Bouquet of Benefits (BoB) 1,739,472 144,956
+A. Base Salary 2,484,960 207,080
+Variable Compensation 274,623
+B. Variable Compensation 274,623
+C. Total Target Cash (TTC) - A+B 2,759,583
+Provident Fund (PF) 89,460 7,455
+Gratuity 35,856 2,988
+Mediclaim Insurance Premium 12,929
+D. Retiral and Other Benefits 138,245
+Cost to Company (CTC) - C+D 2,897,828
+
+016201000053093
+
+
+estimate - 1000
+Excel file
+Name,Company Name, Country, Email,
+
+Type -Organiser, SPeaker, Delegate
+
+1. a unique QR for each delegate
+  will receive on email and can show to Admin team on site and get the badge
+  send email 1 week before the event
+
+
+2. 
+
+
+2 GRoup of user
+    a.Organiser, SPeaker, Delegate
+    b. Guest or Visitor (name TBC later)
+
+They will use Guest or visitor pass.
+
+Badge size 15.5*10cm
+
+Bag collection?
+
+Day 1 - 19th Jan- 8am to 8pm lobby level.
+Day 2 - 20th Jan- 8 to 5	
+
+CROWD Management festure
+1
